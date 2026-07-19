@@ -1,0 +1,263 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Privacy Policy / Политика конфиденциальности</title>
+<style>
+  :root {
+    --ink: #1c1c1c;
+    --paper: #fbfaf8;
+    --line: #dcd8d0;
+    --muted: #6b6660;
+    --accent: #2f5d50;
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    background: var(--paper);
+    color: var(--ink);
+    font-family: "Georgia", "Times New Roman", serif;
+    line-height: 1.65;
+  }
+  .toolbar {
+    position: sticky;
+    top: 0;
+    background: var(--paper);
+    border-bottom: 1px solid var(--line);
+    padding: 14px 24px;
+    display: flex;
+    justify-content: flex-end;
+    gap: 8px;
+    z-index: 10;
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  }
+  .lang-btn {
+    border: 1px solid var(--line);
+    background: transparent;
+    color: var(--muted);
+    padding: 6px 14px;
+    font-size: 13px;
+    letter-spacing: 0.04em;
+    cursor: pointer;
+    border-radius: 3px;
+    transition: all 0.15s ease;
+  }
+  .lang-btn.active {
+    background: var(--accent);
+    border-color: var(--accent);
+    color: #fff;
+  }
+  .lang-btn:not(.active):hover {
+    border-color: var(--accent);
+    color: var(--accent);
+  }
+  main {
+    max-width: 720px;
+    margin: 0 auto;
+    padding: 48px 24px 100px;
+  }
+  h1 {
+    font-size: 28px;
+    margin-bottom: 4px;
+  }
+  .meta {
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+    font-size: 13px;
+    color: var(--muted);
+    margin-bottom: 40px;
+    padding-bottom: 24px;
+    border-bottom: 1px solid var(--line);
+  }
+  h2 {
+    font-size: 19px;
+    margin-top: 44px;
+    margin-bottom: 14px;
+    color: var(--accent);
+  }
+  h3 {
+    font-size: 16px;
+    margin-top: 24px;
+    margin-bottom: 10px;
+  }
+  p, li { font-size: 16px; }
+  ul { padding-left: 22px; }
+  li { margin-bottom: 6px; }
+  .footer-note {
+    margin-top: 56px;
+    padding-top: 20px;
+    border-top: 1px solid var(--line);
+    font-size: 13px;
+    color: var(--muted);
+    font-style: italic;
+  }
+  a { color: var(--accent); }
+  [data-lang] { display: none; }
+  [data-lang].active { display: block; }
+</style>
+</head>
+<body>
+
+<div class="toolbar">
+  <button class="lang-btn" id="btn-ru" onclick="setLang('ru')">RU</button>
+  <button class="lang-btn" id="btn-en" onclick="setLang('en')">EN</button>
+</div>
+
+<main>
+
+<!-- ================= RUSSIAN ================= -->
+<div data-lang="ru">
+  <h1>Политика конфиденциальности</h1>
+  <div class="meta">
+    Расширение: Audio Recorder<br>
+    Дата последнего обновления: 19.07.2026<br>
+    Контакт: ilyabolshakov44@gmail.com
+  </div>
+
+  <h2>1. Общие положения</h2>
+  <p>Настоящая Политика конфиденциальности определяет порядок обработки персональных данных пользователей браузерного расширения «[Название]», разработанного [ФИО / название компании] («Оператор», «мы»). Используя расширение, вы соглашаетесь с условиями настоящей Политики.</p>
+
+  <h2>2. Какие данные мы собираем</h2>
+  <p>Расширение собирает исключительно <strong>обезличенную статистику кликов</strong> пользователей внутри интерфейса расширения (например, какие кнопки и функции используются чаще всего).</p>
+  <p>Мы <strong>не собираем</strong>: имена, email, IP-адреса, историю посещённых сайтов, содержимое страниц, данные аккаунта или любые иные сведения, позволяющие прямо или косвенно идентифицировать личность пользователя.</p>
+  <p>Собираемые данные о кликах не связываются с каким-либо идентификатором пользователя или устройства и не могут быть использованы для восстановления личности.</p>
+
+  <h2>3. Цели обработки данных</h2>
+  <p>Обезличенная статистика кликов используется исключительно для анализа того, какие функции расширения востребованы, и для улучшения удобства использования продукта.</p>
+
+  <h2>4. Правовые основания обработки (GDPR)</h2>
+  <p>Поскольку собираемые данные являются обезличенными (anonymised) и не позволяют идентифицировать пользователя, они не относятся к категории персональных данных по смыслу ст. 4(1) GDPR. Тем не менее мы придерживаемся принципов минимизации данных и прозрачности (ст. 5 GDPR) при их обработке.</p>
+
+  <h2>5. Передача данных третьим лицам</h2>
+  <p>Обезличенная статистика может обрабатываться сервисом аналитики [укажите сервис, например: собственный сервер / Plausible / другое]. Поскольку данные не являются персональными, их передача не подпадает под требования GDPR или 152-ФЗ о передаче персональных данных. Мы не продаём и не передаём данные рекламным сетям.</p>
+
+  <h2>6. Сроки хранения данных</h2>
+  <p>Обезличенная статистика кликов хранится в агрегированном виде в течение [укажите срок, например: 12 месяцев] и используется только в сводном, неперсонализированном виде.</p>
+
+  <h2>7. Права пользователя</h2>
+
+  <h3>Для пользователей из ЕС (GDPR)</h3>
+  <ul>
+    <li>Доступ к своим данным</li>
+    <li>Исправление неточных данных</li>
+    <li>Удаление данных («право на забвение»)</li>
+    <li>Ограничение обработки</li>
+    <li>Переносимость данных</li>
+    <li>Возражение против обработки</li>
+    <li>Отзыв согласия в любой момент</li>
+    <li>Жалоба в надзорный орган по защите данных</li>
+  </ul>
+
+  <h3>Для пользователей из РФ (152-ФЗ)</h3>
+  <ul>
+    <li>Получение информации об обработке данных</li>
+    <li>Уточнение, блокирование или уничтожение данных</li>
+    <li>Отзыв согласия на обработку</li>
+    <li>Обжалование действий Оператора в Роскомнадзоре или в суде</li>
+  </ul>
+
+  <h2>8. Безопасность данных</h2>
+  <p>Мы применяем организационные и технические меры защиты данных от несанкционированного доступа, изменения или раскрытия.</p>
+
+  <h2>9. Дети</h2>
+  <p>Поскольку расширение не собирает персональные данные, оно не осуществляет целенаправленный сбор данных детей. Расширение может использоваться пользователями любого возраста в рамках правил соответствующего магазина расширений.</p>
+
+  <h2>10. Международная передача данных</h2>
+  <p>Так как собираемые данные являются обезличенными и не относятся к персональным данным, требования о локализации персональных данных (ст. 18 ч. 5 152-ФЗ) и трансграничной передаче персональных данных (GDPR) к ним не применяются.</p>
+
+  <h2>11. Изменения в Политике</h2>
+  <p>Актуальная версия документа всегда доступна по адресу этой страницы. О существенных изменениях мы уведомим пользователей дополнительно.</p>
+
+  <h2>12. Контакты</h2>
+  <p>По вопросам обработки персональных данных: <a href="mailto:ilyabolshakov44@gmail.com">ilyabolshakov44@gmail.com</a></p>
+
+  <div class="footer-note">Данный документ является шаблоном и не заменяет юридическую консультацию.</div>
+</div>
+
+<!-- ================= ENGLISH ================= -->
+<div data-lang="en">
+  <h1>Privacy Policy</h1>
+  <div class="meta">
+    Extension: Audio Recorder<br>
+    Last updated: 19.07.2026<br>
+    Contact: ilyabolshakov44@gmail.com
+  </div>
+
+  <h2>1. General Provisions</h2>
+  <p>This Privacy Policy governs the processing of personal data of users of the browser extension "[Name]" developed by [Company / Individual name] ("Operator", "we"). By using the extension, you agree to the terms of this Policy.</p>
+
+  <h2>2. Data We Collect</h2>
+  <p>The extension collects only <strong>anonymized click statistics</strong> within the extension's interface (e.g., which buttons and features are used most often).</p>
+  <p>We <strong>do not collect</strong>: names, email addresses, IP addresses, browsing history, page content, account data, or any other information that could directly or indirectly identify a user.</p>
+  <p>Click data is not linked to any user or device identifier and cannot be used to re-identify a person.</p>
+
+  <h2>3. Purposes of Processing</h2>
+  <p>Anonymized click statistics are used solely to understand which extension features are used and to improve the product's usability.</p>
+
+  <h2>4. Legal Basis for Processing (GDPR)</h2>
+  <p>Because the data collected is anonymized and cannot identify a user, it does not constitute "personal data" within the meaning of Art. 4(1) GDPR. We nonetheless apply the principles of data minimization and transparency (Art. 5 GDPR) to this processing.</p>
+
+  <h2>5. Disclosure to Third Parties</h2>
+  <p>Anonymized statistics may be processed by an analytics provider [specify: e.g., self-hosted / Plausible / other]. As the data is not personal data, its transfer does not fall under GDPR or 152-FZ requirements for personal data transfer. We do not sell or share data with advertising networks.</p>
+
+  <h2>6. Data Retention</h2>
+  <p>Anonymized click statistics are retained in aggregated form for [specify period, e.g., 12 months] and are used only in summarized, non-personalized form.</p>
+
+  <h2>7. User Rights</h2>
+
+  <h3>For EU users (GDPR)</h3>
+  <ul>
+    <li>Right of access to your data</li>
+    <li>Right to rectification of inaccurate data</li>
+    <li>Right to erasure ("right to be forgotten")</li>
+    <li>Right to restrict processing</li>
+    <li>Right to data portability</li>
+    <li>Right to object to processing</li>
+    <li>Right to withdraw consent at any time</li>
+    <li>Right to lodge a complaint with a data protection authority</li>
+  </ul>
+
+  <h3>For Russian users (Federal Law No. 152-FZ)</h3>
+  <ul>
+    <li>Right to information about data processing</li>
+    <li>Right to rectification, blocking, or deletion of data</li>
+    <li>Right to withdraw consent to processing</li>
+    <li>Right to appeal the Operator's actions to Roskomnadzor or in court</li>
+  </ul>
+
+  <h2>8. Data Security</h2>
+  <p>We implement organizational and technical measures to protect data from unauthorized access, alteration, or disclosure.</p>
+
+  <h2>9. Children</h2>
+  <p>Since the extension does not collect personal data, it does not knowingly target or collect data from children specifically. The extension may be used by users of any age, subject to the applicable extension store's rules.</p>
+
+  <h2>10. International Data Transfers</h2>
+  <p>As the data collected is anonymized and does not constitute personal data, the localization requirements under 152-FZ (Art. 18(5)) and cross-border personal data transfer rules under GDPR do not apply.</p>
+
+  <h2>11. Changes to This Policy</h2>
+  <p>The current version of this document is always available at this page's address. We will notify users of material changes separately.</p>
+
+  <h2>12. Contact</h2>
+  <p>For questions regarding personal data processing: <a href="mailto:ilyabolshakov44@gmail.com">ilyabolshakov44@gmail.com</a></p>
+
+  <div class="footer-note">This document is a template and does not constitute legal advice.</div>
+</div>
+
+</main>
+
+<script>
+  function setLang(lang) {
+    document.querySelectorAll('[data-lang]').forEach(el => {
+      el.classList.toggle('active', el.getAttribute('data-lang') === lang);
+    });
+    document.getElementById('btn-ru').classList.toggle('active', lang === 'ru');
+    document.getElementById('btn-en').classList.toggle('active', lang === 'en');
+    document.documentElement.lang = lang;
+    document.title = lang === 'ru' ? 'Политика конфиденциальности' : 'Privacy Policy';
+  }
+
+  setLang('ru');
+</script>
+
+</body>
+</html>
